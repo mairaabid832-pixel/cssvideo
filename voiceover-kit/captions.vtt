@@ -1,0 +1,613 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:02.976
+Welcome home to W3.CSS: a free,
+
+00:00:02.976 --> 00:00:08.045
+lightweight CSS framework with ready-made classes for layout,
+
+00:00:08.045 --> 00:00:09.790
+color and components.
+
+00:00:09.790 --> 00:00:15.368
+Here is the intro. Plain HTML looks like a document from
+
+00:00:15.368 --> 00:00:20.548
+the nineties. Add one link to the W3.CSS stylesheet,
+
+00:00:20.548 --> 00:00:24.433
+and the very same HTML becomes a clean,
+
+00:00:24.433 --> 00:00:27.720
+modern storefront. No build step,
+
+00:00:27.720 --> 00:00:30.210
+and no JavaScript needed.
+
+00:00:30.210 --> 00:00:34.361
+Across this video we build one small shop,
+
+00:00:34.361 --> 00:00:39.600
+Moonkiln, and learn every W3.CSS topic along the way.
+
+00:00:40.400 --> 00:00:47.000
+W3.CSS Containers: add w3-container to give any element sixteen pixels of
+
+00:00:47.000 --> 00:00:49.712
+padding on the left and right.
+
+00:00:49.712 --> 00:00:53.600
+Add a color class, and it becomes a banner.
+
+00:00:54.400 --> 00:00:58.339
+W3.CSS Panels add vertical space too.
+
+00:00:58.339 --> 00:01:02.065
+Use w3-panel for a highlighted box,
+
+00:01:02.065 --> 00:01:07.600
+and add w3-leftbar for an accent stripe on the left.
+
+00:01:08.400 --> 00:01:11.957
+W3.CSS Borders: w3-border draws a box,
+
+00:01:11.957 --> 00:01:16.638
+w3-border-top and w3-bottombar draw a single side,
+
+00:01:16.638 --> 00:01:21.600
+and a color class like w3-border-teal sets the color.
+
+00:01:22.400 --> 00:01:26.971
+W3.CSS Cards use w3-card for a soft shadow,
+
+00:01:26.971 --> 00:01:30.159
+or w3-card-4 for a deeper one.
+
+00:01:30.159 --> 00:01:34.624
+Put an image on top and a container below,
+
+00:01:34.624 --> 00:01:37.600
+and you have a product card.
+
+00:01:38.400 --> 00:01:42.519
+W3.CSS Padding adds space inside an element.
+
+00:01:42.519 --> 00:01:47.013
+Use w3-padding for sixteen pixels on every side,
+
+00:01:47.013 --> 00:01:51.600
+or sizes like w3-padding-large and w3-padding-64.
+
+00:01:52.400 --> 00:01:56.549
+W3.CSS Margins add space outside an element.
+
+00:01:56.549 --> 00:02:04.091
+w3-margin, w3-margin-top and w3-section push neighbors away and give your layout
+
+00:02:04.091 --> 00:02:05.600
+room to breathe.
+
+00:02:06.400 --> 00:02:09.658
+W3.CSS Buttons start with w3-button.
+
+00:02:09.658 --> 00:02:12.463
+Add a color, round the corners,
+
+00:02:12.463 --> 00:02:17.350
+make it large, or stretch it full width with w3-block.
+
+00:02:17.350 --> 00:02:21.219
+Hover effects come with classes like w3-hover-black.
+
+00:02:21.219 --> 00:02:23.600
+Watch the checkout button react.
+
+00:02:24.400 --> 00:02:28.317
+W3.CSS Responsive layouts are mobile first.
+
+00:02:28.317 --> 00:02:31.049
+Give a column the classes s12,
+
+00:02:31.049 --> 00:02:31.960
+m6 and l4.
+
+00:02:31.960 --> 00:02:35.778
+On a small screen it is full width,
+
+00:02:35.778 --> 00:02:39.050
+on a medium screen half width,
+
+00:02:39.050 --> 00:02:42.540
+and on a large screen one third.
+
+00:02:42.540 --> 00:02:48.222
+Watch the products rearrange as the screen shrinks from desktop to
+
+00:02:48.222 --> 00:02:49.600
+tablet to phone.
+
+00:02:50.400 --> 00:02:54.891
+W3.CSS Flexbox starts with w3-flex.
+
+00:02:54.891 --> 00:03:01.050
+The children of the container become flex items,
+
+00:03:01.050 --> 00:03:03.360
+laid out in a row.
+
+00:03:03.360 --> 00:03:08.534
+Add w3-gap for spacing between the items,
+
+00:03:08.534 --> 00:03:15.600
+or use w3-flex-column to stack them in a column instead.
+
+00:03:16.400 --> 00:03:20.201
+W3.CSS Flex Helpers shorten the common patterns.
+
+00:03:20.201 --> 00:03:27.010
+w3-flex-between spreads items apart, and w3-flex-align-center centers them vertically.
+
+00:03:27.010 --> 00:03:32.245
+w3-flex-spacer pushes one item to the end.
+
+00:03:32.245 --> 00:03:36.858
+These helpers are new in version six,
+
+00:03:36.858 --> 00:03:39.600
+so you write less CSS.
+
+00:03:40.400 --> 00:03:44.862
+W3.CSS Grid gives you two-dimensional layouts.
+
+00:03:44.862 --> 00:03:52.720
+Add w3-grid, then choose the columns with the CSS grid-template-columns property.
+
+00:03:52.720 --> 00:03:57.287
+Rows and columns line up together,
+
+00:03:57.287 --> 00:04:03.600
+which makes a grid ideal for a product gallery.
+
+00:04:04.400 --> 00:04:09.116
+W3.CSS Grid Helpers include the gap classes.
+
+00:04:09.116 --> 00:04:14.260
+w3-gap-small is eight pixels, w3-gap is sixteen,
+
+00:04:14.260 --> 00:04:17.690
+and w3-gap-large is twenty-four.
+
+00:04:17.690 --> 00:04:23.600
+They work in both grid and flexbox layouts.
+
+00:04:24.400 --> 00:04:28.609
+W3.CSS Rows: wrap columns in w3-row,
+
+00:04:28.609 --> 00:04:33.052
+and use w3-row-padding to add gutters.
+
+00:04:33.052 --> 00:04:39.600
+Classes such as w3-third and w3-half then share the row.
+
+00:04:40.400 --> 00:04:44.863
+W3.CSS Cells behave like table cells.
+
+00:04:44.863 --> 00:04:49.327
+Put w3-cell items inside w3-cell-row,
+
+00:04:49.327 --> 00:04:55.600
+and use w3-cell-middle to center content vertically.
+
+00:04:56.400 --> 00:05:03.360
+The W3.CSS 12-columns grid divides each row into twelve equal parts.
+
+00:05:03.360 --> 00:05:09.955
+Classes like m3 and m9 take three and nine of those
+
+00:05:09.955 --> 00:05:14.740
+parts, so together they fill the row.
+
+00:05:14.740 --> 00:05:21.035
+On a phone, columns without a small size simply stack.
+
+00:05:21.035 --> 00:05:23.600
+Watch the rows reflow.
+
+00:05:24.400 --> 00:05:28.740
+W3.CSS Mobile layouts are mobile first.
+
+00:05:28.740 --> 00:05:31.855
+Add w3-mobile to an element,
+
+00:05:31.855 --> 00:05:36.640
+and it becomes full width on small screens.
+
+00:05:36.640 --> 00:05:41.990
+Here the menu buttons stack on the phone,
+
+00:05:41.990 --> 00:05:47.600
+and sit side by side on tablet and desktop.
+
+00:05:48.400 --> 00:05:55.339
+W3.CSS Pages: use w3-content to center your page with a maximum
+
+00:05:55.339 --> 00:05:59.304
+width of nine hundred eighty pixels,
+
+00:05:59.304 --> 00:06:03.600
+so lines stay readable on wide screens.
+
+00:06:04.400 --> 00:06:08.150
+W3.CSS Positioning places elements inside a container.
+
+00:06:08.150 --> 00:06:14.260
+Give the parent w3-display-container, and its children can be positioned relative to it.
+
+00:06:14.260 --> 00:06:21.095
+Then use w3-display-topleft, w3-display-middle or w3-display-bottomright to pin a title,
+
+00:06:21.095 --> 00:06:25.600
+a slogan or a date exactly where you want it on the image.
+
+00:06:26.400 --> 00:06:32.238
+W3.CSS Visibility classes show or hide elements by screen size.
+
+00:06:32.238 --> 00:06:37.520
+w3-hide-small hides on phones, w3-hide-medium on tablets,
+
+00:06:37.520 --> 00:06:40.300
+and w3-hide-large on desktops.
+
+00:06:40.300 --> 00:06:45.600
+Watch each paragraph disappear at its own size.
+
+00:06:46.400 --> 00:06:52.205
+W3.CSS Colors come as background classes like w3-teal,
+
+00:06:52.205 --> 00:06:59.730
+text classes like w3-text-red, and border classes like w3-border-blue.
+
+00:06:59.730 --> 00:07:03.600
+Pale and dark variants are included.
+
+00:07:04.400 --> 00:07:08.232
+W3.CSS Defaults give clean headings,
+
+00:07:08.232 --> 00:07:15.152
+links, tables and images, so plain HTML already looks tidy before
+
+00:07:15.152 --> 00:07:17.600
+you add a single class.
+
+00:07:18.400 --> 00:07:23.460
+W3.CSS Text classes change size and alignment.
+
+00:07:23.460 --> 00:07:28.740
+w3-xxlarge makes text big, w3-center centers it,
+
+00:07:28.740 --> 00:07:31.600
+and w3-opacity softens it.
+
+00:07:32.400 --> 00:07:40.844
+W3.CSS Fonts: w3-serif, w3-monospace and w3-cursive switch the font family,
+
+00:07:40.844 --> 00:07:44.447
+and w3-wide adds letter spacing,
+
+00:07:44.447 --> 00:07:47.600
+which is great for headings.
+
+00:07:48.400 --> 00:07:54.471
+W3.CSS Dark Mode is a version six feature.
+
+00:07:54.471 --> 00:08:03.000
+Add the w3-dark-mode class to the body or to any container.
+
+00:08:03.000 --> 00:08:08.943
+The default page colors switch to dark values,
+
+00:08:08.943 --> 00:08:17.600
+while explicit color classes such as w3-teal keep their own colors.
+
+00:08:18.400 --> 00:08:22.336
+W3.CSS Variables store the default fonts,
+
+00:08:22.336 --> 00:08:25.600
+colors and sizes as CSS variables.
+
+00:08:25.600 --> 00:08:31.106
+Override them in a style block after loading W3.CSS,
+
+00:08:31.106 --> 00:08:36.506
+such as the font family or the table surface color,
+
+00:08:36.506 --> 00:08:43.600
+and every component follows. You never edit the W3.CSS file itself.
+
+00:08:44.400 --> 00:08:52.227
+W3.CSS RTL supports right to left languages like Urdu and Arabic.
+
+00:08:52.227 --> 00:08:54.997
+Add w3-rtl to the body,
+
+00:08:54.997 --> 00:08:58.730
+and the layout direction flips.
+
+00:08:58.730 --> 00:09:02.762
+The flexbox helpers use logical spacing,
+
+00:09:02.762 --> 00:09:07.600
+so they follow the text direction automatically.
+
+00:09:08.400 --> 00:09:13.831
+W3.CSS Notes highlight a tip inside your content.
+
+00:09:13.831 --> 00:09:17.600
+Use w3-note for a soft yellow box.
+
+00:09:18.400 --> 00:09:21.572
+W3.CSS Quotes combine a panel,
+
+00:09:21.572 --> 00:09:27.600
+a left bar and a serif font to give a quotation presence.
+
+00:09:28.400 --> 00:09:32.652
+W3.CSS Alerts use w3-panel with a color.
+
+00:09:32.652 --> 00:09:37.329
+Add a close button with w3-display-topright,
+
+00:09:37.329 --> 00:09:43.600
+and a little JavaScript hides the alert when it is clicked.
+
+00:09:44.400 --> 00:09:48.430
+W3.CSS Tables start with w3-table.
+
+00:09:48.430 --> 00:09:54.711
+Add w3-bordered for lines, w3-striped for zebra rows,
+
+00:09:54.711 --> 00:09:58.504
+w3-hoverable to highlight a row,
+
+00:09:58.504 --> 00:10:03.600
+or w3-table-all to get all of them at once.
+
+00:10:04.400 --> 00:10:11.593
+W3.CSS Lists turn a ul into a styled list with w3-ul.
+
+00:10:11.593 --> 00:10:19.600
+Add w3-border and w3-hoverable for a clean, menu-like list.
+
+00:10:20.400 --> 00:10:28.411
+W3.CSS Bars use w3-bar for a horizontal row of w3-bar-item elements.
+
+00:10:28.411 --> 00:10:33.005
+Combine them with w3-button for a menu,
+
+00:10:33.005 --> 00:10:37.600
+and w3-right pushes an item to the end.
+
+00:10:38.400 --> 00:10:47.993
+W3.CSS Dropdowns wrap a button and a w3-dropdown-content box inside w3-dropdown-hover.
+
+00:10:47.993 --> 00:10:52.790
+Hover over the button and the menu appears.
+
+00:10:52.790 --> 00:10:59.600
+For touch screens, use w3-dropdown-click with a little JavaScript.
+
+00:11:00.400 --> 00:11:05.471
+W3.CSS Accordions show and hide sections.
+
+00:11:05.471 --> 00:11:12.522
+A button toggles the w3-show class on a hidden container,
+
+00:11:12.522 --> 00:11:16.480
+so one click reveals the answer.
+
+00:11:16.480 --> 00:11:21.600
+It is perfect for a shop FAQ.
+
+00:11:22.400 --> 00:11:27.794
+W3.CSS Navigation combines bars and buttons.
+
+00:11:27.794 --> 00:11:33.555
+Use w3-bar-block to stack the links vertically,
+
+00:11:33.555 --> 00:11:37.600
+and w3-bar for a horizontal menu.
+
+00:11:38.400 --> 00:11:44.306
+W3.CSS Code Reuse lets you share one header across many pages
+
+00:11:44.306 --> 00:11:50.018
+with w3.includeHTML. Write the header once in its own file,
+
+00:11:50.018 --> 00:11:53.600
+then include it with w3-include-html.
+
+00:11:54.400 --> 00:12:02.305
+W3.CSS Sidebar creates a side navigation panel with w3-sidebar.
+
+00:12:02.305 --> 00:12:07.450
+It stays fixed to the side of the screen.
+
+00:12:07.450 --> 00:12:15.227
+Push the page content aside with a left margin that matches
+
+00:12:15.227 --> 00:12:17.600
+the sidebar width.
+
+00:12:18.400 --> 00:12:26.974
+W3.CSS Tabs are a bar of buttons plus content sections.
+
+00:12:26.974 --> 00:12:36.950
+JavaScript shows one section at a time and highlights the active
+
+00:12:36.950 --> 00:12:39.600
+tab with a color.
+
+00:12:40.400 --> 00:12:45.590
+W3.CSS Images become responsive with w3-image.
+
+00:12:45.590 --> 00:12:50.667
+Add w3-round or w3-circle for rounded shapes,
+
+00:12:50.667 --> 00:12:53.600
+and w3-border for a frame.
+
+00:12:54.400 --> 00:13:02.516
+W3.CSS Display includes w3-display-hover, which reveals extra content only when you
+
+00:13:02.516 --> 00:13:07.600
+hover over the container, like a quick-view caption.
+
+00:13:08.400 --> 00:13:14.020
+W3.CSS Inputs style forms. w3-input with w3-border gives text fields a
+
+00:13:14.020 --> 00:13:16.990
+clean outline, full width by default.
+
+00:13:16.990 --> 00:13:21.580
+The w3-select, w3-check and w3-radio classes style dropdowns,
+
+00:13:21.580 --> 00:13:24.440
+checkboxes and radio buttons to match,
+
+00:13:24.440 --> 00:13:27.600
+so a whole checkout form looks consistent.
+
+00:13:28.400 --> 00:13:30.523
+W3.CSS Round classes soften corners.
+
+00:13:30.523 --> 00:13:34.592
+Choose w3-round-small, w3-round, w3-round-xlarge or w3-round-xxlarge,
+
+00:13:34.592 --> 00:13:36.421
+and the more extreme the class,
+
+00:13:36.421 --> 00:13:37.600
+the rounder the box.
+
+00:13:38.400 --> 00:13:43.777
+W3.CSS Badges are small circles with a count,
+
+00:13:43.777 --> 00:13:47.600
+like a cart total. Use w3-badge.
+
+00:13:48.400 --> 00:13:52.418
+W3.CSS Tags are labels for categories.
+
+00:13:52.418 --> 00:13:57.600
+w3-tag marks them, and w3-round makes them pills.
+
+00:13:58.400 --> 00:14:03.700
+W3.CSS Animations add motion with one class.
+
+00:14:03.700 --> 00:14:08.639
+w3-animate-top slides content from above,
+
+00:14:08.639 --> 00:14:15.384
+w3-animate-left from the side, w3-animate-zoom grows it,
+
+00:14:15.384 --> 00:14:19.600
+and w3-animate-opacity fades it in.
+
+00:14:20.400 --> 00:14:24.800
+W3.CSS Effects style images: w3-opacity fades them,
+
+00:14:24.800 --> 00:14:28.941
+w3-grayscale removes color, w3-sepia warms them,
+
+00:14:28.941 --> 00:14:33.600
+and w3-hover-shadow lifts a card when you point at it.
+
+00:14:34.400 --> 00:14:40.502
+W3.CSS Pagination is a w3-bar of w3-button items.
+
+00:14:40.502 --> 00:14:47.600
+Mark the current page with a color class such as w3-teal.
+
+00:14:48.400 --> 00:14:54.842
+W3.CSS Progress Bars use a grey track and a colored container
+
+00:14:54.842 --> 00:14:57.798
+whose width is a percentage.
+
+00:14:57.798 --> 00:15:01.600
+Change the width, and the bar fills.
+
+00:15:02.400 --> 00:15:08.700
+W3.CSS Slideshow cycles through images inside a w3-display-container.
+
+00:15:08.700 --> 00:15:12.078
+JavaScript shows one slide at a time,
+
+00:15:12.078 --> 00:15:15.730
+and the arrow buttons move between them.
+
+00:15:15.730 --> 00:15:20.723
+Place the arrows with w3-display-left and w3-display-right,
+
+00:15:20.723 --> 00:15:23.600
+and your product gallery is ready.
+
+00:15:24.400 --> 00:15:30.459
+W3.CSS Modal opens a dialog over the page.
+
+00:15:30.459 --> 00:15:36.230
+The w3-modal class is hidden by default,
+
+00:15:36.230 --> 00:15:42.000
+and JavaScript sets it to display block.
+
+00:15:42.000 --> 00:15:47.600
+Add w3-animate-top, and the content slides in.
+
+00:15:48.400 --> 00:15:53.008
+W3.CSS Tooltips show a hint on hover.
+
+00:15:53.008 --> 00:15:56.868
+Wrap the element in w3-tooltip,
+
+00:15:56.868 --> 00:16:01.600
+and put the hint in a w3-text element.
+
+00:16:02.400 --> 00:16:05.047
+W3.CSS Code displays code with w3-code,
+
+00:16:05.047 --> 00:16:07.559
+which gives a boxed, monospace block.
+
+00:16:07.559 --> 00:16:10.545
+For short inline snippets inside a sentence,
+
+00:16:10.545 --> 00:16:13.600
+w3-codespan highlights the class name neatly.
+
+00:16:14.400 --> 00:16:20.277
+W3.CSS Filters search a list as you type.
+
+00:16:20.277 --> 00:16:31.600
+The w3.filterHTML function hides every item that does not match the input text.
+
+00:16:32.400 --> 00:16:38.281
+W3.CSS Material gives a Material Design look:
+
+00:16:38.281 --> 00:16:42.594
+cards with shadows, strong color,
+
+00:16:42.594 --> 00:16:45.600
+bars and hover effects.
+
+00:16:46.400 --> 00:16:50.880
+W3.CSS Case: we put it all together in a responsive shop
+
+00:16:50.880 --> 00:16:52.640
+page, with a menu bar,
+
+00:16:52.640 --> 00:16:56.240
+a banner, three product columns and a footer.
+
+00:16:56.240 --> 00:16:59.600
+That is every W3.CSS topic. Keep building!
