@@ -1,0 +1,36 @@
+name: Render video
+
+on:
+  workflow_dispatch:
+    inputs:
+      scale:
+        description: "Resolution: 1 = 1080p, 0.6667 = 720p, 0.5 = 540p"
+        default: "1"
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - name: System libraries for Chrome
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libnss3 libdbus-1-3 libatk1.0-0 libgbm-dev libxrandr2 libxkbcommon-dev \
+            libxfixes3 libxcomposite1 libxdamage1 libatk-bridge2.0-0 libpango-1.0-0 libcairo2 libcups2 fonts-noto-color-emoji
+          sudo apt-get install -y libasound2t64 || sudo apt-get install -y libasound2
+      - run: npm ci
+      - name: Check the timeline
+        run: python3 scripts/validate_project.py . --strict
+      - name: Render
+        run: npx remotion render Course out/course.mp4 --codec=h264 --crf=18 --scale=${{ inputs.scale }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: w3css-masterclass-video
+          path: out/course.mp4
+          retention-days: 14
+          compression-level: 0
